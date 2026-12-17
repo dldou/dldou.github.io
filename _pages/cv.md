@@ -3,6 +3,7 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+utility_page: true
 redirect_from:
   - /resume
 ---

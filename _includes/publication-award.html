@@ -1,0 +1,7 @@
+{% assign honor = include.honor | default: "" %}
+{% if honor != "" %}
+  {% assign short_honor = honor %}
+  {% if honor contains "MORSE" %}{% assign short_honor = "Best Paper Award" %}{% endif %}
+  {% if honor contains "Bioucas-Dias" %}{% assign short_honor = "Bioucas-Dias Best Paper Award" %}{% endif %}
+  <span class="dd-award" title="{{ honor | escape }}">{{ short_honor | escape }}</span>
+{% endif %}
