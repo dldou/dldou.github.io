@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" role="img" aria-labelledby="t d">
+<title id="t">Effective dimension feedback loop</title><desc id="d">A target dimension and a smoothed Hill proxy measured from the Dirichlet VAE posterior determine the beta update. The new beta weights the KL term at the next epoch.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l8 5-8 5" fill="none" stroke="#386354" stroke-width="1.8"/></marker><marker id="back" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l8 5-8 5" fill="none" stroke="#9e6843" stroke-width="1.8"/></marker></defs>
+<rect width="960" height="294" rx="14" fill="#fcfbf7"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M116 94h165" stroke="#386354" stroke-width="2.1" marker-end="url(#arrow)"/><path d="M418 94h256" stroke="#386354" stroke-width="2.1" marker-end="url(#arrow)"/>
+ <path d="M713 163c0 52-63 66-131 66H444c-61 0-98-28-98-75" stroke="#9e6843" stroke-width="2.8" marker-end="url(#back)"/>
+ <path d="M691 118l38-66 38 66Z" stroke="#386354" stroke-width="2.2" fill="#eaf0e8"/>
+ <path d="M708 89h43m-35-16 28 45m0-45-28 45" stroke="#b3c9b9" stroke-width="1.2"/>
+</g>
+<g fill="#4a7866"><circle cx="726" cy="89" r="4"/><circle cx="719" cy="103" r="4.4"/><circle cx="738" cy="103" r="4.4"/></g>
+<circle cx="346" cy="94" r="44" fill="#eaf0e8" stroke="#7fab96" stroke-width="1.5"/>
+<text x="346" y="111" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="48" fill="#224d3f">β</text>
+<g font-family="Inter,DejaVu Sans,sans-serif" text-anchor="middle">
+<g font-size="23" font-weight="570" fill="#172e2a"><text x="165" y="70">Target dimension</text><text x="346" y="40">Controller</text><text x="729" y="147">Dirichlet VAE</text><text x="534" y="255">Smoothed Hill proxy</text></g>
+<g font-size="18" fill="#426153"><text x="545" y="76">KL weight</text><text x="794" y="206">Latent posterior</text><text x="533" y="279">Measured effective dimension</text></g>
+</g></svg>

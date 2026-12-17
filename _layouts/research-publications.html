@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/css/research-publications.css' | relative_url }}">
+<main id="main-content" class="dd-pub" aria-labelledby="dd-pub-title">
+  <div class="dd-pub__inner">
+    <header class="dd-pub__header">
+      <div><p class="dd-pub__venue">Delphine Doutsas</p><h1 id="dd-pub-title">Publications</h1><p class="dd-pub__tagline">From mixed measurements to latent representations.</p></div>
+      {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}">Google Scholar</a>{% endif %}
+    </header>
+    {{ content }}
+  </div>
+</main>

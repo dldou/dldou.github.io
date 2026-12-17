@@ -8,3 +8,9 @@ venue: "Advances in Neural Information Processing Systems (NeurIPS 2026)"
 paperurl: "https://neurips.cc/Downloads/2026"
 paper_label: "NeurIPS 2026 downloads index"
 ---
+
+<link rel="stylesheet" href="{{ '/assets/css/critical-simplex.css' | relative_url }}">
+
+{% include critical-simplex.html %}
+
+<script defer src="{{ '/assets/js/critical-simplex.js' | relative_url }}"></script>
