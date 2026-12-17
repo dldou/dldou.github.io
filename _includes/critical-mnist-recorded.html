@@ -1,0 +1,14 @@
+<section class="sx-recorded" data-sx-recorded data-folder="{{ '/assets/images/publications/mnist-beta/' | relative_url }}" aria-label="Recorded MNIST archetypes from the paper">
+  <h2>Archetypes across β</h2>
+  <p>Original MNIST panels from Figure 13. The slider switches between separate evaluated settings.</p>
+  <label>β / β̂<sub>c</sub> <input type="range" min="0" max="4" value="0" step="1" data-recorded-slider> <output data-recorded-value>0.1</output></label>
+  <figure>
+    <img data-recorded-frame src="{{ '/assets/images/publications/mnist-beta/mnist-0p1.png' | relative_url }}" alt="MNIST simplex below the estimated critical beta">
+    <figcaption>Doutsas &amp; Figliuzzi, Figure 13, cropped · MNIST classes 0, 1 and 7.</figcaption>
+  </figure>
+  <div data-recorded-corners class="sx-recorded-corners">
+  {% for corner in (1..3) %}
+    <figure><img data-recorded-corner="{{ corner }}" src="{{ '/assets/images/publications/mnist-beta/mnist-0p1-corner-' | append: corner | append: '.png' | relative_url }}" alt="Archetype {{ corner }} at the current beta"><figcaption>{% cycle 'Top','Bottom left','Bottom right' %}</figcaption></figure>
+  {% endfor %}
+  </div>
+</section>

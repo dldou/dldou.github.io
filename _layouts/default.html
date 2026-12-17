@@ -9,9 +9,10 @@ layout: compress
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% if page.utility_page %}<link rel="stylesheet" href="{{ '/assets/css/portfolio-utility.css' | relative_url }}">{% endif %}
   </head>
 
-  <body>
+  <body{% if page.utility_page %} class="utility-page"{% endif %}>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}

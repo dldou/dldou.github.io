@@ -4,7 +4,7 @@ title: "Publications"
 permalink: /publications/
 author_profile: false
 ---
-{% assign sorted_publications = site.publications | sort: "date" %}
+{% assign sorted_publications = site.publications | sort: "date" | reverse %}
 {% for post in sorted_publications %}
   {% assign figure_name = "" %}
   {% assign summary = "" %}
@@ -42,7 +42,7 @@ author_profile: false
   <article class="dd-pub__item">
     <div>
       <p class="dd-pub__venue">{{ short_venue | escape }}</p>
-      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <div class="dd-pub__title-row{% if post.award and post.award != empty %} has-honor{% endif %}"><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>{% include publication-award.html honor=post.award %}</div>
       {% if post.authors %}<p class="dd-pub__authors">{{ post.authors | escape }}</p>{% endif %}
       {% if summary != "" %}<p class="dd-pub__summary">{{ summary | escape }}</p>{% endif %}
       <p class="dd-pub__links">

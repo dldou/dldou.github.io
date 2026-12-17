@@ -2,11 +2,10 @@
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+utility_page: true
 ---
 
-## Teaching
-
-### Mines Paris - PSL University
+## Mines Paris-PSL University
 
 - **2025 - present** — [*IASD M.Sc.*](https://www.masteriasd.eu/en/)<br>
   Deep Learning for Image Analysis
@@ -18,7 +17,7 @@ author_profile: true
   Machine Learning
 {: .teaching-list}
 
-### Sorbonne University
+## Sorbonne University
 
 - **2021 - 2022** — *MIPI undergraduate program*<br>
   Tutoring for B.Sc. students
