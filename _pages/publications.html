@@ -1,19 +1,61 @@
 ---
+layout: research-publications
 title: "Publications"
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
-
-{% include base_path %}
-
-<div class="publications-intro publications-intro--links">
-  <a class="publications-intro__link" href="{{ site.author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
-</div>
-
-<div class="publications-list">
-{% assign sorted_publications = site.publications | sort: "date" | reverse %}
-
+{% assign sorted_publications = site.publications | sort: "date" %}
 {% for post in sorted_publications %}
-  {% include archive-single.html %}
+  {% assign figure_name = "" %}
+  {% assign summary = "" %}
+  {% assign figure_alt = "" %}
+  {% assign figure_caption = "" %}
+  {% assign short_venue = post.venue %}
+  {% assign code_url = nil %}
+  {% case post.url %}
+    {% when "/publication/2026-beyond-gaussian-dirichlet-beta-vaes" %}
+      {% assign figure_name = "beyond-collapse.png" %}
+      {% assign figure_alt = "Two panels compare final KL on the original PBMC dataset and after excluding five cells." %}
+      {% assign figure_caption = "Delphine Doutsas and Bruno Figliuzzi, Fig. 2(a,b), cropped · CC BY 4.0" %}
+      {% assign short_venue = "arXiv preprint" %}
+      {% assign summary = "Extends the local analysis of posterior collapse beyond Gaussian and Dirichlet priors, for models with affine decoders." %}
+    {% when "/publication/2026-critical-beta-scale-posterior-collapse" %}
+      {% assign figure_name = "critical-simplexes-mnist.png" %}
+      {% assign figure_alt = "Three MNIST simplex panels from Figure 2 at increasing beta. The posterior means concentrate near the centre above the threshold." %}
+      {% assign figure_caption = "Doutsas & Figliuzzi, Fig. 2 (cropped) · Three separate runs on the same MNIST classes." %}
+      {% assign short_venue = "NeurIPS · 2026" %}
+      {% assign code_url = "https://github.com/dldou/dir-vae-collapse" %}
+      {% assign summary = "Derives a local stability threshold for posterior collapse in Dirichlet β-VAEs." %}
+    {% when "/publication/2026-effective-dimension-control-in-beta-vae" %}
+      {% assign figure_name = "auto-beta.svg" %}
+      {% assign figure_alt = "A feedback loop adjusts β to control the effective number of active materials." %}
+      {% assign figure_caption = "Auto-β uses the measured effective dimension to update the KL weight." %}
+      {% assign short_venue = "CVPR Workshops · MORSE · 2026" %}
+      {% assign summary = "Adjusts β through feedback to control how many components the model uses in hyperspectral unmixing." %}
+    {% when "/publication/2024-optimal-transport-for-bhu" %}
+      {% assign figure_name = "ot-architecture.svg" %}
+      {% assign figure_alt = "Encoder and decoder architecture with a Dirichlet-target Sinkhorn penalty on the abundance distribution." %}
+      {% assign figure_caption = "Optimal transport regularizes the distribution of estimated material proportions." %}
+      {% assign short_venue = "IEEE WHISPERS · 2024" %}
+      {% assign summary = "Uses optimal transport regularization to address blind hyperspectral unmixing when observations are highly mixed." %}
+  {% endcase %}
+  <article class="dd-pub__item">
+    <div>
+      <p class="dd-pub__venue">{{ short_venue | escape }}</p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      {% if post.authors %}<p class="dd-pub__authors">{{ post.authors | escape }}</p>{% endif %}
+      {% if summary != "" %}<p class="dd-pub__summary">{{ summary | escape }}</p>{% endif %}
+      <p class="dd-pub__links">
+        <a href="{{ post.url | relative_url }}">Details</a>
+        {% if post.paperurl %}<a href="{{ post.paperurl }}">{{ post.paper_label | default: "Paper" | escape }}</a>{% endif %}
+        {% if code_url %}<a href="{{ code_url }}">Code</a>{% endif %}
+      </p>
+    </div>
+    {% if figure_name != "" %}
+    <figure class="dd-pub__figure">
+      <img src="{{ figure_name | prepend: '/assets/images/publications/' | relative_url }}" alt="{{ figure_alt | escape }}" loading="lazy">
+      <figcaption>{{ figure_caption | escape }}{% if figure_name == "beyond-collapse.png" %} · <a href="https://arxiv.org/abs/2612.25602">Source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">License</a>{% endif %}</figcaption>
+    </figure>
+    {% endif %}
+  </article>
 {% endfor %}
-</div>

@@ -1,0 +1,18 @@
+.dd-pub,.dd-pub *{box-sizing:border-box}
+.dd-pub{background:#f5f2e9;color:#172e2a;padding:clamp(2.6rem,6vw,5.75rem) clamp(1.05rem,5vw,4rem);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.dd-pub__inner{max-width:67rem;margin-inline:auto}
+.dd-pub__header{display:flex;align-items:end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.75rem}
+.dd-pub h1{font:400 clamp(2.8rem,6.2vw,5rem)/1 Georgia,"Times New Roman",serif;letter-spacing:-.04em;margin:.55rem 0 0;color:inherit}
+.dd-pub__item{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(1.3rem,4vw,4.4rem);align-items:center;padding:clamp(1.45rem,3vw,2.25rem) 0;border-top:1px solid #d5d4c6}
+.dd-pub__item h2{color:inherit;margin:.5rem 0;font:400 clamp(1.34rem,2.4vw,2rem)/1.22 Georgia,"Times New Roman",serif}
+.dd-pub h2 a{color:inherit;text-decoration:none}.dd-pub h2 a:hover{text-decoration:underline}
+.dd-pub a{color:#235947;text-underline-offset:.18em}
+.dd-pub a:focus-visible{outline:2px solid #285a47;outline-offset:3px}
+.dd-pub__venue{font-size:.77rem;letter-spacing:.11em;text-transform:uppercase;color:#285a47;font-weight:650;margin:0}
+.dd-pub__authors,.dd-pub__summary,.dd-pub__links{font-size:clamp(.94rem,1.4vw,1.04rem);line-height:1.55;margin:.6rem 0 0}
+.dd-pub__authors{color:#426153}.dd-pub__links{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin-top:.85rem}
+.dd-pub__figure{margin:0;text-align:left}.dd-pub__figure img{display:block;width:100%;height:auto;border-radius:.2rem;background:#eeeddf}
+.dd-pub__figure figcaption{font-size:.72rem;color:#426153;margin:.45rem 0 0}
+@media(max-width:46rem){.dd-pub__item{grid-template-columns:1fr;gap:1rem}.dd-pub__figure{max-width:25rem}}
+.dd-pub__tagline{margin:.65rem 0 0;color:#426153;font-size:clamp(1rem,1.8vw,1.2rem)}
+.dd-pub__item h2{overflow-wrap:break-word}

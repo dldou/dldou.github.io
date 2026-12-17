@@ -1,0 +1,36 @@
+<div class="sx-app" data-sx>
+  <header class="sx-head">
+    <p class="sx-top">INTERACTIVE ILLUSTRATION</p>
+    <h1>When the latent space collapses</h1>
+    <p>Move β, then focus or hover over a point to inspect its input.</p>
+  </header>
+  <div class="sx-switch" aria-label="Example dataset">
+    <button type="button" data-mode="digits" aria-pressed="true">MNIST-style digits</button>
+    <button type="button" data-mode="spectral" aria-pressed="false">Hyperspectral pixels</button>
+  </div>
+  <div class="sx-grid">
+    <section class="sx-stage" aria-label="Simplex">
+      <svg viewBox="0 -30 440 421" class="sx-simplex" role="group" aria-label="Three-component latent simplex">
+        <path class="sx-triangle" d="M220 42L36 324H404Z"/>
+        <path class="sx-lattice" d="M158.7 136H281.3M97.3 230H342.7M281.3 136L158.7 324M342.7 230L281.3 324M158.7 136L281.3 324M97.3 230L158.7 324"/>
+        <circle cx="220" cy="230" r="13" class="sx-center"/>
+        <text class="sx-v" x="220" y="-13" text-anchor="middle" data-vertex="0">0</text>
+        <text class="sx-v" x="36" y="380" text-anchor="middle" data-vertex="1">1</text>
+        <text class="sx-v" x="404" y="380" text-anchor="end" data-vertex="2">7</text>
+        <g data-archetypes></g><g data-points></g><circle data-halo cx="220" cy="230" r="10.5" class="sx-halo" aria-hidden="true"/>
+      </svg>
+      <div class="sx-slider">
+        <label>β / β<sub>c</sub><input data-slider type="range" min="0.2" max="1.2" value="0.2" step="0.01"><output data-beta>0.20</output></label>
+        <div class="sx-slider-footer"><span data-state>Below threshold</span><button type="button" data-play>Play β sweep</button></div>
+      </div>
+    </section>
+    <section class="sx-sample" aria-label="Selected input sample">
+      <div class="sx-sample-header"><strong>Input sample</strong><span data-id>D01</span></div>
+      <div class="sx-sample-core" data-sample></div>
+      <p data-label class="sx-label"></p>
+      <p class="sx-sub">Pick a sample below if points overlap.</p>
+      <div data-sample-list class="sx-list" role="group" aria-label="Select an input sample"></div>
+    </section>
+  </div>
+  <p class="sx-note">Illustration, not experimental data. Digits are drawn and spectra are simulated. The motion illustrates collapse, not a training trajectory or a universal threshold.</p>
+</div>

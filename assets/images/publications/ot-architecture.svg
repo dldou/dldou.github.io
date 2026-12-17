@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" role="img" aria-labelledby="t d">
+<title id="t">Optimal transport regularized autoencoder</title><desc id="d">Spectra pass through the encoder and become simplex-constrained abundances. A linear decoder reconstructs the spectra. Sinkhorn divergence between the empirical abundances and a Dirichlet target is added to the reconstruction loss during training.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l8 5-8 5" fill="none" stroke="#326258" stroke-width="1.8"/></marker><marker id="orange" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l8 5-8 5" fill="none" stroke="#9e6843" stroke-width="1.8"/></marker></defs>
+<rect width="960" height="294" rx="14" fill="#fcfbf7"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M51 118h143m-143 0V52M764 118h143m-143 0V52" stroke="#c6d4ca" stroke-width="1.7"/>
+ <path d="M53 109c17-17 26-25 43-12s34 16 48-5 25-35 48-36m-139 46c21 6 39-2 48-15s23-16 35-5 28 8 38-9l18-6" stroke="#326258" stroke-width="2.7"/>
+ <path d="M767 109c18-14 26-26 44-12s34 15 47-5 27-34 47-36m-138 46c20 6 39-2 48-15s22-15 35-5 28 8 39-9l17-6" stroke="#326258" stroke-width="2.7"/>
+ <path d="M222 90h157" stroke="#326258" stroke-width="1.9" marker-end="url(#arrow)"/><path d="M576 90h157" stroke="#326258" stroke-width="1.9" marker-end="url(#arrow)"/>
+ <path d="M425 123l53-82 53 82Z" stroke="#326258" stroke-width="2.4" fill="#eaf0e8"/>
+ <path d="M443 95h70m-51-28 37 56m-1-56-37 56" stroke="#b3c9b9" stroke-width="1.2"/>
+ <path d="M480 159v48" stroke="#9e6843" stroke-width="1.9" marker-end="url(#orange)"/><path d="M296 230h86" stroke="#9e6843" stroke-width="1.9" marker-end="url(#orange)"/>
+ <path d="M562 230h91" stroke="#9e6843" stroke-width="1.9" marker-end="url(#orange)"/>
+</g>
+<g fill="#4a7866"><circle cx="465" cy="92" r="4.3"/><circle cx="474" cy="103" r="4.3"/><circle cx="488" cy="84" r="4.3"/><circle cx="494" cy="105" r="4.3"/></g>
+<g font-family="Inter,DejaVu Sans,sans-serif" text-anchor="middle" fill="#172e2a">
+<g font-size="24" font-weight="570"><text x="121" y="146">Spectra</text><text x="478" y="147">Abundances</text><text x="838" y="146">Reconstruction</text></g>
+<g font-size="19" fill="#426153"><text x="297" y="75">Encoder</text><text x="654" y="75">Linear decoder</text></g>
+<g font-size="23" font-weight="550"><text x="201" y="238" fill="#704e37">Dirichlet target</text><text x="479" y="238">Sinkhorn</text><text x="783" y="238">Training loss</text></g>
+<text x="783" y="265" font-size="17" fill="#426153">Reconstruction + weighted OT</text>
+</g></svg>

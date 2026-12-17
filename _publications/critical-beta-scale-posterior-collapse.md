@@ -5,7 +5,12 @@ authors: "Delphine Doutsas · Bruno Figliuzzi"
 permalink: /publication/2026-critical-beta-scale-posterior-collapse
 date: 2026-12-01
 venue: "Advances in Neural Information Processing Systems (NeurIPS 2026)"
-location: "Sydney, Australia"
-paperurl: "/paper-coming-soon/"
-paper_label: "Download paper (coming soon)"
+paperurl: "https://neurips.cc/Downloads/2026"
+paper_label: "NeurIPS 2026 downloads index"
 ---
+
+<link rel="stylesheet" href="{{ '/assets/css/critical-simplex.css' | relative_url }}">
+
+{% include critical-simplex.html %}
+
+<script defer src="{{ '/assets/js/critical-simplex.js' | relative_url }}"></script>
