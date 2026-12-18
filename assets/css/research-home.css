@@ -36,3 +36,11 @@ body.dd-home-compact .dd-compact-footer :is(a,summary):focus-visible{outline:2px
 @media(max-width:33rem){body.dd-home-compact .dd-compact-footer nav{margin-inline-start:0;justify-content:flex-start}}
 
 body.dd-home-compact .masthead .site-identity {position:relative;inset-block-start:-2px}
+
+.dd-home__copy {min-inline-size:0;container-type:inline-size}
+.dd-home .dd-home__copy h1 {max-width:none;text-wrap:initial;font-size:clamp(2rem,5.55vw,4.65rem)}
+.dd-home .dd-home__copy h1 > span {display:block}
+@supports (font-size:1cqi) {
+  .dd-home .dd-home__copy h1 {font-size:min(clamp(2rem,5.55vw,4.65rem),10cqi)}
+  .dd-home .dd-home__copy h1 > span {white-space:nowrap}
+}

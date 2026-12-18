@@ -6,7 +6,10 @@ layout: compress
 
 <!doctype html>
 <html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
+  {% assign dd_shared_footer = false %}
+{% if page.layout == 'research-publications' or page.url == '/teaching/' or page.url == '/cv/' %}{% assign dd_shared_footer = true %}{% endif %}
   <head>
+    {% if dd_shared_footer %}<link rel="stylesheet" href="{{ '/assets/css/compact-section-footer.css' | relative_url }}">{% endif %}
     {% include head.html %}
     {% include head/custom.html %}
     {% if page.utility_page %}<link rel="stylesheet" href="{{ '/assets/css/portfolio-utility.css' | relative_url }}">{% endif %}
@@ -19,10 +22,10 @@ layout: compress
 
     {{ content }}
 
-    <div class="page__footer">
+    <div class="page__footer{% if dd_shared_footer %} dd-shared-compact{% endif %}">
       <footer>
         {% include footer/custom.html %}
-        {% if page.layout == "research-home" %}{% include compact-home-footer.html %}{% else %}{% include footer.html %}{% endif %}
+        {% if page.layout == "research-home" or dd_shared_footer %}{% include compact-home-footer.html %}{% else %}{% include footer.html %}{% endif %}
       </footer>
     </div>
 
