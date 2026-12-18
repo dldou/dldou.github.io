@@ -40,7 +40,7 @@ author_profile: false
     {% if figure_name != "" %}
     <figure class="dd-pub__figure">
       <img src="{{ figure_name | prepend: '/assets/images/publications/' | relative_url }}" alt="{{ figure_alt | escape }}" loading="lazy">
-      <figcaption>{{ figure_caption | escape }}{% if figure_name == "beyond-collapse.png" %} <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{% endif %}</figcaption>
+      <figcaption>{{ figure_caption | escape }}</figcaption>
     </figure>
     {% endif %}
     {% include publication-resources.html paper=resource_key %}

@@ -4,6 +4,6 @@
     <a href="https://github.com/{{ site.author.github }}">GitHub</a>
     {% if site.atom_feed.hide != true %}<a href="{{ site.atom_feed.path | default: '/feed.xml' | relative_url }}">Feed</a>{% endif %}
     <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a>
-    <details><summary>Credits</summary><p>Powered by <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a>.</p></details>
+    <details><summary>Credits</summary><p>Powered by <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a>.</p>{% if page.layout == 'research-publications' %}<p>PBMC figure: Delphine Doutsas and Bruno Figliuzzi, panels 2(a,b) extracted from <a href="https://arxiv.org/abs/2612.25602">Beyond Gaussian and Dirichlet β-VAEs</a>, <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>{% endif %}</details>
   </nav>
 </div>
