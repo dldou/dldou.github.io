@@ -31,7 +31,7 @@ author_profile: false
       {% assign resource_key = "transport" %}
       {% assign short_venue = "IEEE WHISPERS · 2024" %}
   {% endcase %}
-  <article class="dd-pub__item{% if figure_name != empty %} has-figure{% endif %}">
+  <article {% if resource_key %}id="{% case resource_key %}{% when 'beyond' %}beyond-gaussian-dirichlet{% when 'critical' %}critical-beta-scale{% when 'controller' %}effective-dimension{% when 'transport' %}optimal-transport{% endcase %}"{% endif %} class="dd-pub__item{% if figure_name != empty %} has-figure{% endif %}">
     <div class="dd-pub__entry">
       <div class="dd-pub__title-row{% if post.award and post.award != empty %} has-honor{% endif %}"><h2>{{ post.title | escape }}</h2>{% include publication-award.html honor=post.award %}</div>
       {% if post.authors %}<p class="dd-pub__authors">{{ post.authors | escape }}</p>{% endif %}
@@ -46,3 +46,5 @@ author_profile: false
     {% include publication-resources.html paper=resource_key %}
   </article>
 {% endfor %}
+
+<script defer src="{{ '/assets/js/publication-anchors.js' | relative_url }}"></script>
