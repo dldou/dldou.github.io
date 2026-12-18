@@ -44,3 +44,15 @@ body.dd-home-compact .masthead .site-identity {position:relative;inset-block-sta
   .dd-home .dd-home__copy h1 {font-size:min(clamp(2rem,5.55vw,4.65rem),10cqi)}
   .dd-home .dd-home__copy h1 > span {white-space:nowrap}
 }
+
+html[data-theme="dark"] .dd-home {background:var(--dd-bg);color:var(--dd-ink)}
+html[data-theme="dark"] .dd-home :is(.dd-home__body small,.hc-observed>span,.hc-material){color:var(--dd-muted)}
+html[data-theme="dark"] .dd-home :is(.dd-home__body a,.hc-equals,.hc-times,.hc-part+.hc-part::before){color:var(--dd-link)}
+html[data-theme="dark"] .dd-home .hc{color:var(--dd-ink)}
+html[data-theme="dark"] .dd-home .hc-part{border-color:var(--dd-border)}
+html[data-theme="dark"] .dd-home .hc-guide{stroke:#94afa0}
+html[data-theme="dark"] .dd-home .hc-curve{stroke:#e5eee4}
+html[data-theme="dark"] .dd-home .hc-water .hc-curve{stroke:#83c8e8}
+html[data-theme="dark"] .dd-home .hc-soil .hc-curve{stroke:#e6ad82}
+html[data-theme="dark"] .dd-home .hc-tree .hc-curve{stroke:#9cda99}
+html[data-theme="dark"] .dd-home .hc-tile:focus-visible{stroke:#e5eee4}

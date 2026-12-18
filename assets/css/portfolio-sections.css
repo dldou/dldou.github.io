@@ -1,7 +1,7 @@
-.dd-pub,.dd-detail,.sx-app{
+.dd-pub,.dd-detail,.sx-app,.dd-home{
  --dd-bg:#f5f2e9;--dd-ink:#172e2a;--dd-muted:#426153;--dd-link:#235947;--dd-border:#d5d4c6;
  --dd-card:#fcfbf6;--dd-award-bg:#eee9da;--dd-award-ink:#504633;--dd-award-border:#cfc4aa;--dd-triangle:#eff2e7}
-html[data-theme="dark"] :is(.dd-pub,.dd-detail,.sx-app){
+html[data-theme="dark"] :is(.dd-pub,.dd-detail,.sx-app,.dd-home){
  --dd-bg:#172420;--dd-ink:#e5eee4;--dd-muted:#b1c6b7;--dd-link:#a7d7b6;--dd-border:#3c5148;
  --dd-card:#202f29;--dd-award-bg:#363428;--dd-award-ink:#e5d7b6;--dd-award-border:#695e46;--dd-triangle:#263c32;
  color-scheme:dark}
