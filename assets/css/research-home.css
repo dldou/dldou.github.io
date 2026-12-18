@@ -14,3 +14,12 @@
 @media(prefers-reduced-motion:reduce){.dd-home *{scroll-behavior:auto}}
 
 .dd-home__inner{max-width:75rem;grid-template-columns:minmax(0,38rem) minmax(0,30rem);align-items:center}.dd-home h1{max-width:13ch}@media(max-width:54rem){.dd-home__inner{grid-template-columns:1fr}.dd-home .hc{margin-top:1.75rem}}
+
+.dd-home h1 {font-size:clamp(2.42rem,5.75vw,4.85rem)}
+body.dd-home-compact .page__footer {margin-top:0}
+body.dd-home-compact .page__footer footer {padding-block:.65rem}
+.dd-compact-footer {display:flex;justify-content:space-between;align-items:baseline;gap:.45rem 1rem;flex-wrap:wrap;font-size:.81rem}
+.dd-compact-footer nav {display:flex;align-items:baseline;gap:.4rem .8rem;flex-wrap:wrap}
+.dd-compact-footer details {font-size:inherit;margin:0}
+.dd-compact-footer summary {cursor:pointer}
+.dd-compact-footer details p {margin:.3rem 0 0}

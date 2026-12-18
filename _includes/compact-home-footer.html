@@ -1,0 +1,9 @@
+<div class="dd-compact-footer">
+  <span>&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</span>
+  <nav aria-label="Footer">
+    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    {% if site.atom_feed.hide != true %}<a href="{{ site.atom_feed.path | default: '/feed.xml' | relative_url }}">Feed</a>{% endif %}
+    <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a>
+    <details><summary>Credits</summary><p>Powered by <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a>.</p></details>
+  </nav>
+</div>

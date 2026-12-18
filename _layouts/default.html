@@ -12,7 +12,7 @@ layout: compress
     {% if page.utility_page %}<link rel="stylesheet" href="{{ '/assets/css/portfolio-utility.css' | relative_url }}">{% endif %}
   </head>
 
-  <body{% if page.utility_page %} class="utility-page"{% endif %}>
+  <body{% if page.layout == "research-home" %} class="dd-home-compact"{% elsif page.utility_page %} class="utility-page"{% endif %}>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
@@ -22,7 +22,7 @@ layout: compress
     <div class="page__footer">
       <footer>
         {% include footer/custom.html %}
-        {% include footer.html %}
+        {% if page.layout == "research-home" %}{% include compact-home-footer.html %}{% else %}{% include footer.html %}{% endif %}
       </footer>
     </div>
 
