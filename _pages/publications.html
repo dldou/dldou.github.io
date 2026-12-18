@@ -16,13 +16,13 @@ author_profile: false
       {% assign resource_key = "beyond" %}
       {% assign figure_name = "beyond-collapse.png" %}
       {% assign figure_alt = "Two panels compare final KL on the original PBMC dataset and after excluding five cells." %}
-      {% assign figure_caption = "Delphine Doutsas and Bruno Figliuzzi, Fig. 2(a,b), cropped" %}
+      {% assign figure_caption = "PBMC · Fig. 2(a,b) excerpt" %}
       {% assign short_venue = "arXiv preprint" %}
         {% when "/publication/2026-critical-beta-scale-posterior-collapse" %}
       {% assign resource_key = "critical" %}
-      {% assign figure_name = "critical-simplexes-mnist.png" %}
-      {% assign figure_alt = "Three MNIST simplex panels from Figure 2 at increasing beta. The posterior means concentrate near the centre above the threshold." %}
-      {% assign figure_caption = "Doutsas & Figliuzzi, Fig. 2 (cropped) · Three separate runs on the same MNIST classes." %}
+      {% assign figure_name = "critical-simplexes-mnist-four.png" %}
+      {% assign figure_alt = "Four MNIST simplex panels at β/β̂c = 0.2, 0.95, 1 and 1.2, from left to right." %}
+      {% assign figure_caption = "MNIST · Fig. 13" %}
       {% assign short_venue = "NeurIPS · 2026" %}
             {% when "/publication/2026-effective-dimension-control-in-beta-vae" %}
       {% assign resource_key = "controller" %}
@@ -40,7 +40,7 @@ author_profile: false
     {% if figure_name != "" %}
     <figure class="dd-pub__figure">
       <img src="{{ figure_name | prepend: '/assets/images/publications/' | relative_url }}" alt="{{ figure_alt | escape }}" loading="lazy">
-      <figcaption>{{ figure_caption | escape }}{% if figure_name == "beyond-collapse.png" %} <span title="https://creativecommons.org/licenses/by/4.0/">(CC BY 4.0 license)</span>{% endif %}</figcaption>
+      <figcaption>{{ figure_caption | escape }}{% if figure_name == "beyond-collapse.png" %} <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{% endif %}</figcaption>
     </figure>
     {% endif %}
     {% include publication-resources.html paper=resource_key %}
