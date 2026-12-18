@@ -23,3 +23,14 @@ body.dd-home-compact .page__footer footer {padding-block:.65rem}
 .dd-compact-footer details {font-size:inherit;margin:0}
 .dd-compact-footer summary {cursor:pointer}
 .dd-compact-footer details p {margin:.3rem 0 0}
+
+/* homepage compact link alignment */
+body.dd-home-compact .page__footer footer{padding-block:.5rem}
+body.dd-home-compact .dd-compact-footer{width:100%;align-items:center}
+body.dd-home-compact .dd-compact-footer nav{margin-inline-start:auto;justify-content:flex-end}
+body.dd-home-compact .dd-compact-footer a,
+body.dd-home-compact .dd-home__body>p:last-child a{text-decoration:none}
+body.dd-home-compact .dd-compact-footer a:hover,
+body.dd-home-compact .dd-home__body>p:last-child a:hover{opacity:.82}
+body.dd-home-compact .dd-compact-footer :is(a,summary):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:33rem){body.dd-home-compact .dd-compact-footer nav{margin-inline-start:0;justify-content:flex-start}}
