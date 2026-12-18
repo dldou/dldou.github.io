@@ -13,7 +13,4 @@ paper_label: "NeurIPS 2026 downloads index"
 
 {% include critical-mnist-recorded.html %}
 
-{% include critical-simplex.html %}
-
-<script defer src="{{ '/assets/js/critical-simplex.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/critical-mnist-recorded.js' | relative_url }}"></script>
