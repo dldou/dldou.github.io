@@ -16,3 +16,17 @@
 @media(max-width:46rem){.dd-pub__item{grid-template-columns:1fr;gap:1rem}.dd-pub__figure{max-width:25rem}}
 .dd-pub__tagline{margin:.65rem 0 0;color:#426153;font-size:clamp(1rem,1.8vw,1.2rem)}
 .dd-pub__item h2{overflow-wrap:break-word}
+
+/* Paper titles are plain text; abstracts expand in-place without navigation. */
+html body .dd-pub .dd-pub__item {grid-template-columns:minmax(0,1fr);align-items:start;gap:.7rem 2rem;padding:1.55rem 0 1.65rem;position:relative}
+html body .dd-pub .dd-pub__item.has-figure {grid-template-columns:minmax(0,1.9fr) minmax(0,1fr)}
+.dd-pub__entry {grid-column:1;min-width:0}
+.dd-pub__entry .dd-pub__venue{margin-top:.35rem}
+.dd-pub__item .dd-pub__figure {grid-column:2;grid-row:1;align-self:start;min-width:0}
+.dd-pub__item .dd-pub__figure img {block-size:clamp(5rem,12vw,8.5rem);object-fit:contain}
+.dd-pub__item .dd-pub__resources {grid-column:1 / -1}
+@media(max-width:46rem){
+  html body .dd-pub .dd-pub__item.has-figure{grid-template-columns:minmax(0,1fr)}
+  .dd-pub__item .dd-pub__figure{grid-column:1;grid-row:2}
+  .dd-pub__item .dd-pub__figure img{block-size:auto;max-height:9rem}
+}

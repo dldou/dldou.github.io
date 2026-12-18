@@ -1,0 +1,10 @@
+{% assign refs = site.data.publication_resources[include.paper] %}
+{% if refs %}
+<div class="dd-pub__resources">
+  <details>
+    <summary>Abstract</summary>
+    <p class="dd-pub__abstract">{{ refs.abstract | escape | replace: 'β_c', 'β<sub>c</sub>' }}</p>
+  </details>
+  <a class="dd-pub__resource-link" href="{{ refs.url | escape }}">{{ refs.label | escape }}</a>
+</div>
+{% endif %}
